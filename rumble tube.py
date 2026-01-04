@@ -826,7 +826,6 @@ def main():
         js_path = os.path.join(home_dir, 'rumble.js')
         
         # Save JSON
-        input(videos_data)
         save_videos_json(videos_data, json_path)
         
         # Generate JS
